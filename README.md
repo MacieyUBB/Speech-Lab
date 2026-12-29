@@ -2,6 +2,8 @@
 
 Projekt dydaktyczny w Pythonie: Whisper, VAD, znaczniki czasu słów, napisy SRT, WER z rozbiciem na S/D/I, CER i przetwarzanie katalogów. Korzysta z gotowego modelu — nie trenuje sieci od podstaw.
 
+Autor projektu: [@MacieyUBB](https://github.com/MacieyUBB).
+
 ## Szybki start w PyCharmie
 1. Rozpakować ZIP i otworzyć katalog **SpeechLab** jako projekt.
 2. Utworzyć interpreter virtualenv. Przykładowe środowiska to Python 3.11, 3.12 lub 3.14; Python 3.14 został sprawdzony na Windows.

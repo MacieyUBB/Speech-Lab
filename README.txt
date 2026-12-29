@@ -3,6 +3,9 @@ SpeechLab — instrukcja uruchomienia i zawartość oddawanej pracy
 Repozytorium GitHub:
 https://github.com/MacieyUBB/Speech-Lab
 
+Autor projektu:
+MacieyUBB (GitHub)
+
 Zawartość projektu:
 - main.py oraz pakiet speechlab/ — program do rozpoznawania mowy;
 - tests/ — testy jednostkowe i integracyjne;
