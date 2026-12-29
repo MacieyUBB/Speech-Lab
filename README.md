@@ -23,7 +23,7 @@ W konfiguracji Run dla `main.py` wpisać powyższe argumenty w polu Parameters i
 
 ## Katalog nagrań
 
-Repozytorium zawiera 10 nagrań M4A wykorzystanych w eksperymentach: 7 rozwojowych i 3 testowe. Pliki M4A są śledzone przez Git; pozostałe obsługiwane formaty audio są ignorowane. Pasujące wzorce tekstowe znajdują się w `data/references`.
+Repozytorium zawiera 10 nagrań M4A wykorzystanych w eksperymentach: 7 rozwojowych i 3 testowe. Obsługiwane pliki audio mogą być śledzone przez Git. Pasujące wzorce tekstowe znajdują się w `data/references`.
 
 ```bash
 python main.py data/audio/dev --references data/references/dev --model base
