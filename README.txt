@@ -4,6 +4,8 @@ Repozytorium GitHub:
 https://github.com/MacieyUBB/Speech-Lab
 
 Autor projektu:
+Grochowski Maciej
+Nr albumu: 66190
 MacieyUBB (GitHub)
 
 Zawartość projektu:
