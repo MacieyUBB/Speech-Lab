@@ -1,0 +1,1 @@
+Dzisiaj poznajemy system rozpoznawania mowy. Model zamienia nagranie na tekst. Następnie porównujemy wynik z poprawną transkrypcją. Sprawdzamy wpływ szumu, ciszy oraz szybkości mówienia.

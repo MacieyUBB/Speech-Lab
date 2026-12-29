@@ -1,0 +1,1 @@
+W końcowej próbie sprawdzamy wybraną konfigurację na zdaniach, których wcześniej nie używaliśmy. Wynik zapisujemy, a następnie omawiamy przykłady poprawnych rozpoznań i pomyłek.

@@ -1,0 +1,1 @@
+Podczas eksperymentu porównujemy trzy rozmiary modelu i sprawdzamy działanie filtra ciszy. Następnie analizujemy znaczniki czasu, prawdopodobieństwo słów oraz różnicę między czasem nagrania i czasem przetwarzania.

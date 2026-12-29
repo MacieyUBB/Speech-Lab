@@ -1,0 +1,1 @@
+Kiedy nagranie zawiera długie zdanie, kilka nazw i krótką pauzę, warto sprawdzić, czy system nadal zachowuje kolejność wyrazów oraz poprawnie rozpoznaje końcówki.
