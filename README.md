@@ -23,7 +23,7 @@ W konfiguracji Run dla `main.py` wpisać powyższe argumenty w polu Parameters i
 
 ## Katalog nagrań
 
-Publiczne repozytorium nie zawiera nagrań głosu. Dodaj własne pliki lokalnie do `data/audio/dev` i `data/audio/test`; pasujące wzorce tekstowe są w `data/references`. Pliki audio są ignorowane przez Git.
+Repozytorium zawiera 10 nagrań M4A wykorzystanych w eksperymentach: 7 rozwojowych i 3 testowe. Pliki M4A są śledzone przez Git; pozostałe obsługiwane formaty audio są ignorowane. Pasujące wzorce tekstowe znajdują się w `data/references`.
 
 ```bash
 python main.py data/audio/dev --references data/references/dev --model base
