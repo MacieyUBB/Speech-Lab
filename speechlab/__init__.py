@@ -1,0 +1,1 @@
+"""Dydaktyczny system rozpoznawania mowy."""
